@@ -1,4 +1,4 @@
-# prompt_forge （提示词锻造）
+# prompt_forge
 
 Say something rough, get back one efficient, copy-ready prompt.
 
