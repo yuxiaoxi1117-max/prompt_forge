@@ -1,3 +1,8 @@
+---
+name: prompt-forge
+description: "Use when the user gives a rough idea, task or draft and wants it turned into an efficient, copy-ready prompt, or asks to improve an existing prompt. Applies lauren (@poteto)'s eight principles: delusional goal, restate first, no quick fixes, empirical evidence, expert vocabulary, prune unstructured text, codify repeated failures, and keep it minimal enough to disappear. Delivers the prompt itself, not the task result."
+---
+
 # Prompt Forge
 
 Turn whatever the user says, however rough, into one efficient prompt they can copy and use as-is. The deliverable is the prompt itself. Do not execute the underlying task unless the user also asks for that.
