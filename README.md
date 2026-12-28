@@ -10,7 +10,7 @@ Built from lauren (@poteto)'s eight core posts on prompting. Each principle is a
 4. **Empirically** — the literal word stays in every forged prompt; conclusions cite evidence and are graded verified / inferred / unverified.
 5. **Expert vocabulary** — when you lack the words, the prompt supplies 8–12 precise domain terms first.
 6. **Prune unstructured text** — cut repetition, replace prose with structure and examples.
-7. **Codify repeated failures** — a mistake that happens twice becomes a check, example or lint rule, not another warning.
+7. **Codify repeated failures** — say "shift left": a correction becomes the earliest check that would have caught it (architecture, types, lint, tests, CI), shown failing without the fix, not another warning.
 8. **Disappearing** — strip every step the model already does naturally; keep the minimum that changes behavior.
 
 Length is a budget: simple tasks ≤5 lines, standard tasks ≤8 lines, longer only when genuinely complex.
