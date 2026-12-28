@@ -1,0 +1,5 @@
+name: "prompt_forge"
+title: "Prompt forge: turn raw intent into an efficient prompt （提示词锻造）"
+description: "Use when the user gives a rough idea, task or draft and wants it turned into an efficient, copy-ready prompt （优化提示词、把这段变成提示词、帮我写个提示词、prompt优化）, or asks to improve an existing prompt. Applies lauren (@poteto)'s eight principles: delusional goal, restate first, no quick fixes, empirical evidence, expert vocabulary, prune unstructured text, codify repeated failures, and keep it minimal enough to disappear. Delivers the prompt itself, not the task result."
+category: "Work and knowledge"
+include_in_prompt: true
