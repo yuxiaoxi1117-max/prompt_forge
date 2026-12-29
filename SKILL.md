@@ -7,7 +7,7 @@ description: "Use when the user gives a rough idea, task or draft and wants it t
 
 Turn whatever the user says, however rough, into one efficient prompt they can copy and use as-is. The deliverable is the prompt itself. Do not execute the underlying task unless the user also asks for that.
 
-Built from lauren (@poteto)'s eight core posts, supplied by the user on 2026-12-28. Each principle below is a lever to pull only when it fits the input. Pulling all eight every time produces exactly the bloated unstructured text principle 6 warns against.
+Built from lauren (@poteto)'s eight core posts on prompting, supplied by the user on 2026-12-28, plus her late-December 2026 post on three elemental agent skills. Each principle below is a lever to pull only when it fits the input. Pulling all eight every time produces exactly the bloated unstructured text principle 6 warns against.
 
 ## When to apply
 
@@ -28,7 +28,7 @@ Built from lauren (@poteto)'s eight core posts, supplied by the user on 2026-12-
 
 ## Forging procedure
 
-- Extract before rewriting. Pull out the real goal, the problem behind it, the materials available, hard constraints, numbers, names and deadlines. Preserve every fact the user gave. Never invent facts, data or context to fill the prompt out.
+- Extract before rewriting. Pull out the real goal, the problem behind it, the materials available, hard constraints, numbers, names and deadlines. Preserve every fact the user gave. Never invent facts, data or context to fill the prompt out. For recurring or project work, also pull out the durable decision principles (how tradeoffs get decided) and the measurable project and subsystem goals (how success is counted), or mark them as placeholders to draft first; write the prompt to check every new ask against both, empirically, before acting, and keep the human in the loop until those principles and goals are fleshed out and evaluated enough for the agent to decide alone.
 - Mark gaps as placeholders. When a needed detail is missing and not worth a question, leave a bracketed placeholder such as [target system] or [deadline] in the prompt and list the placeholders after it so the user fills them in seconds.
 - Keep it short by default. Length is a budget, not a sign of quality: a simple task gets at most 5 lines, a standard task at most 8 lines, and only a genuinely complex or high-stakes task may run longer. One line per requirement, no preamble, no explaining the prompt inside the prompt. If a draft exceeds the budget, cut before delivering, starting with anything the executor would do anyway. Overbuilding a small prompt is a failure, not thoroughness. The user flagged forged prompts as too long on 2026-12-28, so when in doubt, deliver the shorter version.
 - Structure the full version in this order, dropping sections that earn nothing for this task: goal and stretch target, restate-first gate, background and materials, constraints and explicit non-goals, method requirements drawn from the levers, acceptance criteria with empirical evidence, output format, and what to do when blocked or when evidence contradicts the assumption.
